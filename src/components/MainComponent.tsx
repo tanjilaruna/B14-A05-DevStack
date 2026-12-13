@@ -4,6 +4,7 @@ import Hero from "./Hero";
 import Technology from "./Technology";
 import type { TCard } from "../Card";
 import { ToastContainer } from "react-toastify";
+import Footer from "../footer";
 
 
 
@@ -23,6 +24,7 @@ const MainComponent = ({technologyPromise}:TMaincomponentProps)=> {
       <Hero />
       <Technology technologyData={technologyData} myStack={myStack} setMyStack={setMyStack}/>
       <ToastContainer position="bottom-right" autoClose={3000} />
+      < Footer/>
     </>
   );
 };
