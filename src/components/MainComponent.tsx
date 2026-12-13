@@ -1,4 +1,4 @@
-import { use, useState } from "react";
+import { use, useState} from "react";
 import Navbar from "./Navbar";
 import Hero from "./Hero";
 import Technology from "./Technology";
@@ -15,7 +15,7 @@ type TMaincomponentProps = {
 const MainComponent = ({technologyPromise}:TMaincomponentProps)=> {
   const technologyData = use(technologyPromise);
    const [myStack, setMyStack] = useState<TCard[]>([]);
-
+   
 
   return (
     <>

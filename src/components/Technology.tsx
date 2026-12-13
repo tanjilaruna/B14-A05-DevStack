@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import type { TCard } from "../Card";
 import TechnologyCard from "./TechnologyCard";
 import { toast } from "react-toastify";
@@ -9,6 +10,14 @@ type TTechnologyProps = {
 };
 
 const Technology = ({ technologyData, myStack, setMyStack }: TTechnologyProps) => {
+  const [loading, setLoading] = useState(true);
+
+ useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 3000);
+    return () => clearTimeout(timer);
+  }, []);
   
   const handleAddToStack = (card: TCard) => {
   const filtered = myStack.filter((el) => el.id !== card.id);
@@ -21,6 +30,7 @@ const handleRemove = (id: TCard["id"]) => {
   setMyStack(myStack.filter((el) => el.id !== id));
   if (removed) toast.info(`${removed.name} removed from stack`);
 };
+
  
   return (
     <section className="mx-auto max-w-7xl px-4 py-8">
@@ -40,16 +50,33 @@ const handleRemove = (id: TCard["id"]) => {
       {/* Main Layout */}
       <div className="grid items-start gap-6 lg:grid-cols-[1fr_320px]">
         {/* Left Side */}
-        <div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {technologyData.map((item) => (
-            <TechnologyCard
-              key={item.id}
-              card={item}
-              handleAddToStack={handleAddToStack}
-              isAdded={myStack.some((el) => el.id === item.id)}
-            />
-          ))}
-        </div>
+        
+<div className="grid items-start gap-4 sm:grid-cols-2 lg:grid-cols-3">
+
+  {/* ⭐ Loading চললে এটি দেখাবে */}
+  
+{loading ? (
+  <div className="col-span-full flex justify-center items-center h-64">
+    <h2 className="text-xl font-semibold text-black">
+      Loading...
+    </h2>
+  </div>
+) : (
+
+    /* ⭐ Loading শেষ হলে Technology Cards দেখাবে */
+    technologyData.map((item) => (
+      <TechnologyCard
+        key={item.id}
+        card={item}
+        handleAddToStack={handleAddToStack}
+        isAdded={myStack.some((el) => el.id === item.id)}
+      />
+    ))
+
+  )}
+
+</div>
+
 
         {/* Right Side */}
         <aside className="sticky top-4 rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
