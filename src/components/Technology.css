@@ -1,0 +1,75 @@
+.technology-header {
+  width: 100%;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.technology-layout {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.technology-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  width: 70%;
+  align-items: stretch;
+}
+
+.my-stack {
+  width: 30%;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  height: fit-content;
+}
+
+.my-stack h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.my-stack p {
+  font-size: 13px;
+  color: #94a3b8;
+  margin-bottom: 16px;
+}
+
+.stack-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+
+.stack-item h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.stack-item span {
+  font-size: 10px;
+  color: #94a3b8;
+}
+
+.stack-item button {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 22px;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.stack-item button:hover {
+  color: #ef4444;
+}

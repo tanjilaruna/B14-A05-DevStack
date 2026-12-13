@@ -1,0 +1,103 @@
+
+.technology-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  position: relative;
+}
+.technology-card img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+.technology-card h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+.technology-card p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+.card-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.card-info span {
+  font-size: 12px;
+  padding: 6px 10px;
+  background-color: #f3f4f6;
+  border-radius: 20px;
+  color: #374151;
+}
+
+.stack-btn {
+  margin-top: 20px;
+  background-color: #111827;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+   width: 100%;
+  padding: 12px;
+  margin-top: auto;
+
+}
+
+.stack-btn:hover {
+  background-color: #374151;
+}
+.technology-description {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+.technology-meta {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 5px;
+}
+
+
+
+.technology-category {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6366f1;
+  background-color: #eef2ff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-top: 10px;
+}
+.technology-rating {
+  font-size: 14px;
+  font-weight: 600;
+  color: #f59e0b;
+  margin-left: auto;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.technology-difficulty {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #15803d;
+  background-color: #dcfce7;
+  padding: 5px 12px;
+  border-radius: 20px;
+  margin-top: 10px;
+}

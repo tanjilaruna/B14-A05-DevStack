@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "React",
+    "badge": "Popular",
+    "category": "Frontend",
+    "description": "A JavaScript library for building interactive user interfaces.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    "rating": 4.9,
+    "difficulty": "Intermediate",
+    "budget": "Free"
+  },
+  {
+    "id": 2,
+    "name": "Next.js",
+    "badge": "Full-Stack",
+    "category": "Frontend",
+    "description": "A React framework for building fast and scalable web applications.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+    "rating": 4.8,
+    "difficulty": "Advanced",
+    "budget": "Free"
+  },
+  {
+    "id": 3,
+    "name": "Node.js",
+    "badge": "Standard",
+    "category": "Backend",
+    "description": "A JavaScript runtime for building server-side applications.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+    "rating": 4.8,
+    "difficulty": "Intermediate",
+    "budget": "Free"
+  },
+  {
+    "id": 4,
+    "name": "Express.js",
+    "badge": "Minimal",
+    "category": "Backend",
+    "description": "A lightweight framework for creating APIs and backend services.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg",
+    "rating": 4.7,
+    "difficulty": "Intermediate",
+    "budget": "Free"
+  },
+  {
+    "id": 5,
+    "name": "MongoDB",
+    "badge": "NoSQL",
+    "category": "Database",
+    "description": "A NoSQL database designed to store flexible document-based data.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+    "rating": 4.8,
+    "difficulty": "Intermediate",
+    "budget": "Free"
+  },
+  {
+    "id": 6,
+    "name": "MySQL",
+    "badge": "Reliable",
+    "category": "Database",
+    "description": "A popular relational database management system.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+    "rating": 4.7,
+    "difficulty": "Beginner",
+    "budget": "Free"
+  },
+  {
+    "id": 7,
+    "name": "JavaScript",
+    "badge": "Ubiquitous",
+    "category": "Language",
+    "description": "A programming language used to create dynamic and interactive websites.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+    "rating": 4.9,
+    "difficulty": "Beginner",
+    "budget": "Free"
+  },
+  {
+    "id": 8,
+    "name": "TypeScript",
+    "badge": "Essential",
+    "category": "Language",
+    "description": "A typed superset of JavaScript for building reliable applications.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+    "rating": 4.8,
+    "difficulty": "Intermediate",
+    "budget": "Free"
+  },
+  {
+    "id": 9,
+    "name": "Docker",
+    "badge": "Containers",
+    "category": "DevOps",
+    "description": "A platform for packaging and running applications in containers.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+    "rating": 4.8,
+    "difficulty": "Advanced",
+    "budget": "Free"
+  },
+  {
+    "id": 10,
+    "name": "Tailwind CSS",
+    "badge": "Modern",
+    "category": "Styling",
+    "description": "A utility-first CSS framework for designing modern responsive interfaces.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg",
+    "rating": 4.9,
+    "difficulty": "Beginner",
+    "budget": "Free"
+  },
+  {
+    "id": 11,
+    "name": "Git",
+    "badge": "Must-Have",
+    "category": "Tools",
+    "description": "A version control system for tracking and managing code changes.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+    "rating": 4.9,
+    "difficulty": "Beginner",
+    "budget": "Free"
+  },
+  {
+    "id": 12,
+    "name": "Figma",
+    "badge": "Design",
+    "category": "Tools",
+    "description": "A collaborative design tool for creating UI and UX prototypes.",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
+    "rating": 4.8,
+    "difficulty": "Beginner",
+    "budget": "Free"
+  }
+]
